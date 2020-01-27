@@ -1,5 +1,5 @@
 Welcome to the Repo-13 wiki!
-1. we have gone through some youtube videos,journals,online sites and have collected some information about some existing products.
+1. we have gone through some youtube videos,online sites and have collected some information about some existing products.
 
 2.  The existing solutions for our course projects are as follows:
 
