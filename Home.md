@@ -31,3 +31,5 @@ Components used and their functions:
 * •	Prototyping Board and Cables: It is a platform where all the components can be connected easily. Jumper wires are used with prototyping boards, which can be connected without soldering.
 * •	USB Cable: The Arduino board is connected to a computer via a USB port. The USB connection is used to upload software and also can be used as a power source when testing. 
 
+![](https://earlybrands.de/wp-content/uploads/2019/04/ki-roboter-und-transportmittel.png)
+
