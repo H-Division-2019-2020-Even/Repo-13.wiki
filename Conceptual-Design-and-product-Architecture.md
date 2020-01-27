@@ -15,6 +15,16 @@ Welcome to the Repo-13 wiki!
 9.|Again go for next desert serving 
 10.|Indicate process completion
 
-## 2.2 Function Tree
+## Function Tree
+**customer part**|**Handling Part**|**serving**
+-----|----|------------------------
+1. Read Data|Items to be served
+  * I/p 1:laddoo|
+  * I/P 2.cupcakes|
+  * I/p 3.candy|
+2. Display Data|storage of items 
+3. Cancel Option| casing of items
+
+
 
 
