@@ -20,11 +20,14 @@
 *|how many dishes should it serve ?| it should serve a minimum of three dishes at least.|
 *|what quantity of food should the bot serve ?| it should serve as customized.|
 *  
-| objectives |
-|------------|
-| Bot must be user friendly |
-| Bot should be easy to maintain|
-| Bot must be cost effective |
-| Bot must be portable |
-| Bot must be customized |
+| objectives | functions | constraints |
+|------------|-----------|-|
+| Bot must be user friendly |serve desserts |Bot must be 1x1 feet sized|
+| Bot should be easy to maintain|  alert the user when its to be refilled |
+| Bot must be cost effective | detect the plate | Bot must work continuously at least for three hours |
+| Bot must be portable |read and display data | Bot should serve three types of desserts |
+| Bot must be customized | store items | bot must be compact |
+
+# problem definition 
+Construct a semi-automatic bot able to store desserts, read and display input data, to detect a plate and then serve multiple desserts of size 1 x 1 feet , portable and easy to maintain. The bot must be customized and able to read the input data. The bot must be user friendly, cost effective and should alert the user when its needed to be refilled. Once charged the bot must work for a minimum of three hours at least.   
   
