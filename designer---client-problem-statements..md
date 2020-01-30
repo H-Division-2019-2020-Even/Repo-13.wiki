@@ -20,5 +20,11 @@
 *|how many dishes should it serve ?| it should serve a minimum of three dishes at least.|
 *|what quantity of food should the bot serve ?| it should serve as customized.|
 *  
-
+| objectives |
+|------------|
+| Bot must be user friendly |
+| Bot should be easy to maintain|
+| Bot must be cost effective |
+| Bot must be portable |
+| Bot must be customized |
   
