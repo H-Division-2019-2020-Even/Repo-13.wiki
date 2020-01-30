@@ -1,2 +1,0 @@
-# problem definition 
-Construct a semi-automatic bot to detect a plate and then serve multiple desserts of size 1 x 1 feet , portable and easy to maintain. The bot must be customized and able to read the input data. The bot must be user friendly, cost effective and should alert the user when its needed to be refilled. the bot me be made out of fiber and should be electrically chargeable. Once charged the bot must work for a minimum of three hours at least.   
