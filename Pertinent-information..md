@@ -23,7 +23,7 @@
 | objectives | functions | constraints |
 |------------|-----------|-|
 | Bot must be user friendly |serve desserts |Bot must be 1x1 feet sized|
-| Bot should be easy to maintain|  alert the user when its to be refilled |
+| Bot should be easy to maintain|  alert the user when its to be refilled | should serve one dessert at one serve |
 | Bot must be cost effective | detect the plate | Bot must work continuously at least for three hours |
 | Bot must be portable |read and display data | Bot should serve three types of desserts |
 | Bot must be customized | store items | bot must be compact |
