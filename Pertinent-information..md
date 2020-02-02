@@ -29,5 +29,5 @@
 | Bot must be customized | store items | bot must be compact |
 
 # problem definition 
-Construct a semi-automatic bot able to store desserts, read and display input data, to detect a plate and then serve multiple desserts of size 1 x 1 feet , portable and easy to maintain. The bot must be customized and able to read the input data. The bot must be user friendly, cost effective and should alert the user when its needed to be refilled. Once charged the bot must work for a minimum of three hours at least.   
+ Construct a semi-automatic bot able to store desserts, read and display input data, to detect a plate and then serve multiple desserts of size 1 x 1 feet , portable and easy to maintain. The bot must be customized and able to read the input data. The bot must be user friendly, cost effective and should alert the user when its needed to be refilled. Once charged the bot must work for a minimum of three hours at least.   
   
