@@ -1,2 +1,3 @@
-Function Tree
-![Fig 1: Function tree of catering bot](https://C:/Users/Dell/Pictures/Screenshots/Screenshot%20(91).png)
+# Function Tree
+
+![Function Tree](https://github.com/H-Division-2019-2020-Even/Repo-13/blob/master/IMG-20200201-WA0037.jpg)
