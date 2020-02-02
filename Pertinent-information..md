@@ -32,19 +32,19 @@
 | Bot must be portable |read and display data | Bot should serve three types of desserts |
 | Bot must be customized | store items | bot must be compact |
 
-##Function steps:
-**sl.No**|     |
----|----
-1.|switch on the machine/bot
-2.|customer input|
-3.|Read data|
-4.|Display data|
-5.|cancel option|
-6.|sense the plate|
-7.|store the dessert|
-8.|carry the desserts|
-9.|Dispense the desserts|
-10.|process completed|
+### Function steps:
+ **sl.No**|**steps involved**
+-------|------------
+*|switch on the machine/bot|
+*|customer input|
+*|Read data|
+*|Display data|
+*|cancel option|
+*|sense the plate|
+*|store the dessert|
+*|carry the desserts|
+*|Dispense the desserts|
+*|process completed|
 
 # problem definition 
  Construct a semi-automatic bot able to store desserts, read and display input data, to detect a plate and then serve multiple desserts of size 1 x 1 feet , portable and easy to maintain. The bot must be customized and able to read the input data. The bot must be user friendly, cost effective and should alert the user when its needed to be refilled. Once charged the bot must work for a minimum of three hours at least.   
