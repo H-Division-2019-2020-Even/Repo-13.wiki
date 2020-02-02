@@ -1,3 +1,7 @@
+# NEED STATEMENT:
+   Annapurna catering services wants an automatic foods catering bot for a wedding function due to shortage of labours.
+
+## 1.1 Question and Answer:
 **sl.no**|**QUESTION**|**Answer**
 -----|------|------
 *| what size should the bot be ?|1. 1X1 feet wide and long.|
