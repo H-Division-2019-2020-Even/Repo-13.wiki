@@ -33,12 +33,12 @@
 ### Pugh Chart
 **Objectives**|**Concept 1**|**Concept 2**|**Concept 3**|**Concept 4**
 -----|------|-----|------
-Cost|++|+|-|Datum|
-Ease of use|++|-|+|Datum|
-storage|++|+|-|Datum|
-Automation|+|-|++|Datum|
-Portability|++|-|+|Datum|
-Hygiene|+|-|++|Datum|
+Cost|++|+|-|Datum
+Ease of use|++|-|+|Datum
+storage|++|+|-|Datum
+Automation|+|-|++|Datum
+Portability|++|-|+|Datum
+Hygiene|+|-|++|Datum
 
 
 
