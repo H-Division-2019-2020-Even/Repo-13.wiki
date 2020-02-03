@@ -16,3 +16,15 @@
 * DESIGN 3:
 ![design 3](https://github.com/H-Division-2019-2020-Even/Repo-13/blob/master/IMG-20200203-WA0002.jpg)
 
+### CONCEPT SELECTION:
+* weightage to objective
+**sl.No**|**objectives**|**weightages**
+----|----|------
+*|cost|7|
+*|ease of use|8|
+*|storage|9|
+*|automation|8|
+*|portability|7|
+*|hygiene|8|
+
+
