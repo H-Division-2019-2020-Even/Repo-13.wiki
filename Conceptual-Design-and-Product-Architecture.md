@@ -15,9 +15,12 @@
 ![design 2](https://github.com/H-Division-2019-2020-Even/Repo-13/blob/master/IMG-20200202-WA0004.jpg)
 * DESIGN 3:
 ![design 3](https://github.com/H-Division-2019-2020-Even/Repo-13/blob/master/IMG-20200203-WA0002.jpg)
+* DESIGN 4:
+![design 4](https://github.com/H-Division-2019-2020-Even/Repo-13/blob/master/IMG-20200203-WA0003.jpg)
 
 ### CONCEPT SELECTION:
-* weightage to objective
+*Weightage to objective
+
 **sl.No**|**objectives**|**weightages**
 ----|----|------
 *|cost|7|
