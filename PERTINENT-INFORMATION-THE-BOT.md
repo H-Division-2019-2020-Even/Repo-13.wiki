@@ -3,7 +3,8 @@
 One labour has to carry one or more number of dishes each time they serve which is time consuming and has a risk of damage of plates. Control of food safety is essential. They need more servants.
 Each table takes longer to serve, and potentially resulting in a slower turnover rate with Chefs falling over each other.
 
- 
+ ![IMAGE 2](https://github.com/H-Division-2019-2020-Even/Repo-13/blob/master/IMAGE%202.jpg?raw=true)
+
 Catering is typically used for formal events, such as weddings and corporate parties, and involves a restaurant or caterer bringing and serving food to guests.
 Since catering requires payment for food, preparation, transportation and service, the costs are a common reason for event organizers to choose other methods of feeding guests
  
