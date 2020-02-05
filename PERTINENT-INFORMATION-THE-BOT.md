@@ -8,6 +8,7 @@ Each table takes longer to serve, and potentially resulting in a slower turnover
 Catering is typically used for formal events, such as weddings and corporate parties, and involves a restaurant or caterer bringing and serving food to guests.
 Since catering requires payment for food, preparation, transportation and service, the costs are a common reason for event organizers to choose other methods of feeding guests
  
+![IMAGE 3](https://github.com/H-Division-2019-2020-Even/Repo-13/blob/master/IMAGE%203.jpg?raw=true)
 Food must be loaded and transported in correct temperature. Fluctuation of customers may occur.
 
 
