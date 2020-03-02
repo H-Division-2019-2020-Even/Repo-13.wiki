@@ -1,6 +1,8 @@
 # Flow Chart
 ![flowchart](https://github.com/H-Division-2019-2020-Even/Repo-13/blob/master/flowchart.png)
 
+Function Specifications
+
 **sl.no**|**Functions**|Specifications
 ------|----------|-----------
 01.|Move the plate|Plate should be moved 5cm
